@@ -5,7 +5,7 @@ class Node {
     Node prev;
 }
 
-public class Main {
+public class doublylinklist4 {
     public static void main(String[] args) {
         int n = 5;
 
@@ -26,4 +26,6 @@ public class Main {
                 newNode.prev = tail;
                 tail = newNode;
             }
+        }
+    }
         }

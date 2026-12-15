@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class doublylinklist4 {
+public class Q4 {
 
     static class Node {
         int val;
